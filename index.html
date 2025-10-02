@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guardiões do Agreste</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 703px; /* largura original da imagem */
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Links posicionados exatamente onde estão os ícones */
+    .instagram-link,
+    .whatsapp-link {
+      position: absolute;
+      width: 55px;  /* tamanho aproximado do ícone */
+      height: 55px;
+      cursor: pointer;
+    }
+
+    /* Instagram: posição aproximada do ícone roxo na imagem original */
+    .instagram-link {
+      left: 290px;
+      top: 1780px;
+    }
+
+    /* WhatsApp: posição aproximada do ícone azul na imagem original */
+    .whatsapp-link {
+      left: 352px;
+      top: 1780px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="papel.png" alt="Guardiões do Agreste" />
+    <a
+      href="https://instagram.com/guardioesdoagreste"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="instagram-link"
+      aria-label="Instagram Guardiões do Agreste"
+      title="Instagram @guardioesdoagreste"
+    ></a>
+    <a
+      href="https://wa.me/5582987166775"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-link"
+      aria-label="WhatsApp Guardiões do Agreste"
+      title="WhatsApp +55 (82) 98716-6775"
+    ></a>
+  </div>
+</body>
+</html>
